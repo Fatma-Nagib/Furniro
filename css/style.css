@@ -1,0 +1,299 @@
+/*-----Global selector-----*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1, h2, h3, h4, h5, h6, p, span, ol, ul, li, a, div, section, article, aside, footer{
+    font-family: 'Poppins';
+} 
+
+.d-inline-block{display: inline-block;}
+
+.float-left{float: left;}
+
+.float-right{float: right;}
+
+.text-right{text-align: right;}
+
+.text-left{text-align: left;}
+
+.text-center{text-align: center;}
+
+.un-list{list-style: none;}
+
+.clear-both{
+    clear: both;
+}
+
+/*-----Header-----*/
+
+.header-icons li button{
+    background: transparent;
+    border: none;
+    width: 28px;
+    height: 28px;
+    text-align: center;
+    line-height: 28px;
+}
+
+.header-icons li:not(:first-of-type) {
+    padding-left: 32px;
+}
+
+.nav-header a{
+    text-decoration: none;
+    font-weight: 500;
+    color: var(--color-black);
+}
+
+.nav-header .un-list li:not(:first-of-type){
+    margin-left: 64px;
+}
+
+.logo-header img{
+    width: 185px;
+}
+
+/*-----Hero section-----*/
+.hero-section{
+    background-image: url(../img/scandinavian-interior-mockup-wall-decal-background\ 1.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    min-height: 712.5326538085938px;
+}
+
+.hero-content{
+    width: 608px;
+    height: 440.345458984375px;
+    background-color: var(--secondary);
+    margin-top: 136.47px;
+    padding-top: 61.63px;
+    padding-left: 42px;
+    padding-right: 42px;
+    border-radius: 10px;
+}
+
+h1{
+    color: var(--primary);
+    font-weight: 700;
+    font-size: 52px;
+}
+
+.hero-section .text-group p{
+    color: var(--font-color);
+    font-weight: 500;
+    font-size: 18px;
+}
+
+.hero-link{
+    width: 222px;
+    height: 74px;
+    background-color: var(--primary);
+    line-height: 74px;
+    display: block;
+    float: left;
+    margin-top: 45.72px;
+}
+
+.hero-link a{
+    text-decoration: none;
+    color: var(--color-white);
+    font-weight: 700;
+    font-size: 16px;
+}
+
+/*-----Browse The Range-----*/
+.browse{
+    padding: 56.47px 100px;
+}
+
+h2{
+    color: var(--font-color);
+    font-weight: 700;
+    font-size: 32px;
+}
+
+.browse p{
+    color: var(--font-color1);
+    font-weight: 400;
+    font-size: 20px;
+    margin-bottom: 62px;
+}
+
+h3{
+    margin-top: 30px;
+}
+
+.item img{
+    max-width: 100%;
+}
+
+/*-----Our Products------*/
+.products{
+    min-height: 1208px;
+    padding: 62px 100px;
+}
+h4{
+    color: var(--color-gray1);
+    font-weight: 700;
+    font-size: 40px;
+}
+
+.item{
+    background-color: var(--light-bg);
+    padding: relative;
+}
+
+.discount{
+    position: absolute;
+    /* top: 24px;
+    right: 24px; */
+    width: 49.17894744873047px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: var(--color-red-accents);
+    color: var(--color-white);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 48px;
+}
+
+h5{
+    color: var(--color-gray1);
+    font-weight: 600;
+    font-size: 24px;
+}
+
+.description{
+    color: var(--color-gray3);
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.price{
+    color: var(--color-gray1);
+    font-weight: 600;
+    font-size: 20px;
+}
+
+span{
+    color: var(--color-gray3);
+    float: right;
+    text-decoration: line-through;
+    font-weight: 400;
+}
+
+.products-link{
+    width: 245px;
+    height: 48px;
+    line-height: 48px;
+    border: 1px solid var(--primary);
+    margin:0 auto;
+    margin-top: 40px;
+}
+
+.products-link a{
+    text-decoration: none;
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 16px;
+}
+
+/*-----50+ Beautiful rooms inspiration-----*/
+.rooms{
+    background-color: var(--light-bg1);
+    min-height: 670px;
+    padding: 44px 0px;
+}
+
+h6{
+    color: var(--color-gray1);
+    font-weight: 700;
+    font-size: 40px;
+    margin-top: 138.5px;
+}
+
+.rooms p{
+    color: var(--color-gray2);
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.rooms-link{
+    width: 176px;
+    height: 48px;
+    background-color: var(--primary);
+    line-height: 48px;
+    text-align: center;
+    margin-top: 41px;
+}
+
+.rooms-link a{
+    text-decoration: none;
+    color: var(--color-white);
+    font-weight: 600;
+    font-size: 16px;
+}
+
+/*-----Footer-----*/
+footer{
+    min-height: 505px;
+    padding-top: 48px;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+footer .col-auto p{
+    color: var(--color-gray5);
+    font-weight: 400;
+    font-size: 16px;
+    margin-top: 50px;
+}
+
+footer .col-8 p{
+    color: var(--color-gray5);
+    font-weight: 500;
+    font-size: 16px;
+    margin-bottom: 55px;
+}
+
+footer li{
+    margin-bottom: 45.666666666666px;
+}
+
+footer a{
+    text-decoration: none;
+    color: var(--color-black);
+    font-weight: 500;
+    font-size: 16px;
+}
+
+footer input{
+    color: var(--color-gray5);
+    font-weight: 400;
+    font-size: 14px;
+    border: unset;
+    border-bottom: 1px solid var(--color-black);;
+    padding-bottom: 3px;
+    margin-right: 12px;
+}
+
+footer button{
+    color: var(--color-black);
+    font-weight: 500;
+    font-size: 14px;
+    border: unset;
+    border-bottom: 1px solid var(--color-black);;
+    padding-bottom: 3px;
+    background-color: transparent;
+}
+
+footer .copyright{
+    margin-top: 35px;
+    color: var(--color-black);
+    font-weight: 400;
+    font-size: 16px;
+}

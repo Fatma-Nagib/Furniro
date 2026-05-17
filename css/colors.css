@@ -1,0 +1,18 @@
+:root {
+    --primary : #b88e2f;
+    --secondary: #fff3e3;
+    --color-white: #ffffff;
+    --color-black: #000000;
+    --color-black1: #111111;
+    --color-red-accents: #e97171;
+    --font-color: #333333;
+    --font-color1: #666666;
+    --light-bg: #f4f5f7;
+    --light-bg1: #fcf8f3;
+    --color-gray1 : #3a3a3a;
+    --color-gray2 : #616161;
+    --color-gray3 : #898989;
+    --color-gray4 : #b0b0b0;
+    --color-gray5: #9f9f9f;
+    --color-gray6: #d9d9d9;
+}
